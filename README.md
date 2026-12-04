@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Jatingarg02/dsa-practice/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Jatingarg02/dsa-practice/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0217-contains-duplicate](https://github.com/Jatingarg02/dsa-practice/tree/master/0217-contains-duplicate) |
+| [0283-move-zeroes](https://github.com/Jatingarg02/dsa-practice/tree/master/0283-move-zeroes) |
 | [0496-next-greater-element-i](https://github.com/Jatingarg02/dsa-practice/tree/master/0496-next-greater-element-i) |
 | [0643-maximum-average-subarray-i](https://github.com/Jatingarg02/dsa-practice/tree/master/0643-maximum-average-subarray-i) |
 | [0704-binary-search](https://github.com/Jatingarg02/dsa-practice/tree/master/0704-binary-search) |
@@ -87,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0160-intersection-of-two-linked-lists](https://github.com/Jatingarg02/dsa-practice/tree/master/0160-intersection-of-two-linked-lists) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Jatingarg02/dsa-practice/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0234-palindrome-linked-list](https://github.com/Jatingarg02/dsa-practice/tree/master/0234-palindrome-linked-list) |
+| [0283-move-zeroes](https://github.com/Jatingarg02/dsa-practice/tree/master/0283-move-zeroes) |
 | [0876-middle-of-the-linked-list](https://github.com/Jatingarg02/dsa-practice/tree/master/0876-middle-of-the-linked-list) |
 ## Binary Search
 |  |

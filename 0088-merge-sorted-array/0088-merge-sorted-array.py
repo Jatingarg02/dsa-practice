@@ -4,7 +4,7 @@ class Solution(object):
         j = n - 1
         write = m + n - 1
         while j != -1:
-            if nums1[i] > nums2[j] and i != -1:
+            if i != -1 and nums1[i] > nums2[j]:
                 nums1[write] = nums1[i]
                 i -= 1
             else:

@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/Jatingarg02/dsa-practice/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Jatingarg02/dsa-practice/tree/master/0242-valid-anagram) |
 | [0496-next-greater-element-i](https://github.com/Jatingarg02/dsa-practice/tree/master/0496-next-greater-element-i) |
+| [1207-unique-number-of-occurrences](https://github.com/Jatingarg02/dsa-practice/tree/master/1207-unique-number-of-occurrences) |
 ## String
 |  |
 | ------- |
@@ -50,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0704-binary-search](https://github.com/Jatingarg02/dsa-practice/tree/master/0704-binary-search) |
 | [0739-daily-temperatures](https://github.com/Jatingarg02/dsa-practice/tree/master/0739-daily-temperatures) |
 | [0977-squares-of-a-sorted-array](https://github.com/Jatingarg02/dsa-practice/tree/master/0977-squares-of-a-sorted-array) |
+| [1207-unique-number-of-occurrences](https://github.com/Jatingarg02/dsa-practice/tree/master/1207-unique-number-of-occurrences) |
 ## Dynamic Programming
 |  |
 | ------- |

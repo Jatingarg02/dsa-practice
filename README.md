@@ -56,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0739-daily-temperatures](https://github.com/Jatingarg02/dsa-practice/tree/master/0739-daily-temperatures) |
 | [0977-squares-of-a-sorted-array](https://github.com/Jatingarg02/dsa-practice/tree/master/0977-squares-of-a-sorted-array) |
 | [1207-unique-number-of-occurrences](https://github.com/Jatingarg02/dsa-practice/tree/master/1207-unique-number-of-occurrences) |
+| [2176-count-equal-and-divisible-pairs-in-an-array](https://github.com/Jatingarg02/dsa-practice/tree/master/2176-count-equal-and-divisible-pairs-in-an-array) |
 ## Dynamic Programming
 |  |
 | ------- |
